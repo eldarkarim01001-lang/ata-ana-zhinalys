@@ -657,7 +657,7 @@ classSelect.addEventListener("change",()=>{
   const c=selectedClass();
   success.style.display="none"; error.style.display="none";
   if(!c){info.style.display="none";return}
-  document.getElementById("date").textContent=(document.documentElement.lang==="ru"?"22 августа 2026 года":"15 тамыз 2026");
+  document.getElementById("date").textContent=(document.documentElement.lang==="ru"?"22 августа 2026 года":"22 тамыз 2026");
   document.getElementById("time").textContent=c.time;
   info.style.display="block";
 });
